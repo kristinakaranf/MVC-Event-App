@@ -1,0 +1,79 @@
+@model List<WebApplication2.Models.Patient>
+
+<h1>Patients</h1>
+
+<a asp-action="Create"
+   class="btn btn-primary">
+
+    Create Patient
+
+</a>
+
+<br />
+<br />
+
+<table class="table">
+
+    <tr>
+
+        <th>Name</th>
+
+        <th>Patient Code</th>
+
+        <th>Gender</th>
+
+        <th>Actions</th>
+
+    </tr>
+
+    @foreach(var item in Model)
+    {
+        <tr>
+
+            <td>
+
+                <a asp-action="Details"
+                   asp-route-id="@item.Id">
+
+                    @item.Name
+
+                </a>
+
+            </td>
+
+            <td>
+
+                @item.PatientCode
+
+            </td>
+
+            <td>
+
+                @item.Gender
+
+            </td>
+
+            <td>
+
+                <a asp-action="Edit"
+                   asp-route-id="@item.Id">
+
+                    Edit
+
+                </a>
+
+                |
+
+                <a asp-action="Delete"
+                   asp-route-id="@item.Id">
+
+                    Delete
+
+                </a>
+
+            </td>
+
+        </tr>
+    }
+
+</table>

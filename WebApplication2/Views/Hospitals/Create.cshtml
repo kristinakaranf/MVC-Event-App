@@ -1,0 +1,47 @@
+@model WebApplication2.Models.Hospital
+
+<h1>Create Hospital</h1>
+
+<form asp-action="Create">
+
+    <div class="form-group">
+
+        <label>Name</label>
+
+        <input asp-for="Name"
+               class="form-control" />
+
+    </div>
+
+    <br />
+
+    <div class="form-group">
+
+        <label>Address</label>
+
+        <input asp-for="Address"
+               class="form-control" />
+
+    </div>
+
+    <br />
+
+    <div class="form-group">
+
+        <label>Image Url</label>
+
+        <input asp-for="ImageUrl"
+               class="form-control" />
+
+    </div>
+
+    <br />
+
+    <button type="submit"
+            class="btn btn-primary">
+
+        Create
+
+    </button>
+
+</form>

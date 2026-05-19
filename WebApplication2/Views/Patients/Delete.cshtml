@@ -1,0 +1,29 @@
+@model WebApplication2.Models.Patient
+
+<h1>Delete Patient</h1>
+
+<h3>Are you sure?</h3>
+
+<div>
+
+    <p>Name: @Model.Name</p>
+
+    <p>Patient Code: @Model.PatientCode</p>
+
+    <p>Gender: @Model.Gender</p>
+
+</div>
+
+<form asp-action="Delete">
+
+    <input type="hidden"
+           asp-for="Id" />
+
+    <button type="submit"
+            class="btn btn-danger">
+
+        Delete
+
+    </button>
+
+</form>

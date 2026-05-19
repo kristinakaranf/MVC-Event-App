@@ -1,0 +1,46 @@
+@model WebApplication2.Models.AddPatientToDoctorViewModel
+
+<h1>Add Patient To Doctor</h1>
+
+<h3>
+
+    Doctor:
+    @Model.Doctor.Name
+
+</h3>
+
+<form asp-action="AddPatient">
+
+    <input type="hidden"
+           asp-for="DoctorId" />
+
+    <div class="form-group">
+
+        <label>Patient</label>
+
+        <select asp-for="PatientId"
+                class="form-control">
+
+            @foreach(var patient in Model.Patients)
+            {
+                <option value="@patient.Id">
+
+                    @patient.Name
+
+                </option>
+            }
+
+        </select>
+
+    </div>
+
+    <br />
+
+    <button type="submit"
+            class="btn btn-primary">
+
+        Add Patient
+
+    </button>
+
+</form>

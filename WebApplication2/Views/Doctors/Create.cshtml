@@ -1,0 +1,58 @@
+@model WebApplication2.Models.Doctor
+
+<h1>Create Doctor</h1>
+
+<form asp-action="Create">
+
+    <div class="form-group">
+
+        <label>Name</label>
+
+        <input asp-for="Name"
+               class="form-control" />
+
+    </div>
+
+    <br />
+
+    <div class="form-group">
+
+        <label>Specialty</label>
+
+        <input asp-for="Specialty"
+               class="form-control" />
+
+    </div>
+
+    <br />
+
+    <div class="form-group">
+
+        <label>Hospital</label>
+
+        <select asp-for="HospitalId"
+                class="form-control">
+
+            @foreach(var hospital in ViewBag.Hospitals)
+            {
+                <option value="@hospital.Id">
+
+                    @hospital.Name
+
+                </option>
+            }
+
+        </select>
+
+    </div>
+
+    <br />
+
+    <button type="submit"
+            class="btn btn-primary">
+
+        Create
+
+    </button>
+
+</form>

@@ -1,0 +1,66 @@
+@model WebApplication2.Models.Patient
+
+<h1>Edit Patient</h1>
+
+<form asp-action="Edit">
+
+    <input type="hidden"
+           asp-for="Id" />
+
+    <div class="form-group">
+
+        <label>Name</label>
+
+        <input asp-for="Name"
+               class="form-control" />
+
+        <span asp-validation-for="Name"
+              class="text-danger"></span>
+
+    </div>
+
+    <br />
+
+    <div class="form-group">
+
+        <label>Patient Code</label>
+
+        <input asp-for="PatientCode"
+               class="form-control" />
+
+        <span asp-validation-for="PatientCode"
+              class="text-danger"></span>
+
+    </div>
+
+    <br />
+
+    <div class="form-group">
+
+        <label>Gender</label>
+
+        <select asp-for="Gender"
+                class="form-control">
+
+            <option value="Male">
+                Male
+            </option>
+
+            <option value="Female">
+                Female
+            </option>
+
+        </select>
+
+    </div>
+
+    <br />
+
+    <button type="submit"
+            class="btn btn-primary">
+
+        Save
+
+    </button>
+
+</form>
